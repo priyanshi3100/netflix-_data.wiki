@@ -22,7 +22,7 @@ select * from netflix.netflix;
 1. The show_id column is the unique id for the dataset, therefore we are going to check for duplicates
 
 SELECT show_id, COUNT(*)                                                                                                                                                                            
-FROM netflix 
+FROM netflix.netflix 
 GROUP BY show_id                                                                                                                                                                                            
 ORDER BY show_id DESC;
 
